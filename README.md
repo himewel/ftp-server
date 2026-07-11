@@ -2,10 +2,6 @@
 
 A multithreaded FTP server written in C that implements the [RFC 959](https://www.ietf.org/rfc/rfc959.txt) minimum specification, with per-client bandwidth throttling (QoS) and support for both active (PORT) and passive (PASV) data transfers.
 
-**Authors:** Welbert Hime ([welberthime@hotmail.com](mailto:welberthime@hotmail.com)) and Gabriel Lopes ([gabriel18.lopes@gmail.com](mailto:gabriel18.lopes@gmail.com))
-
-> This project was developed entirely by the team, without unauthorized assistance from non-team members during implementation.
-
 ## Features
 
 - **RFC 959 minimum implementation** — USER, QUIT, PORT, TYPE, MODE, STRU, RETR, STOR, NOOP
@@ -350,7 +346,3 @@ Reported rates can differ from what an FTP client displays because timing includ
 - GCC
 - POSIX threads (`libpthread`)
 - Linux networking headers (`netinet`, `arpa/inet`, etc.)
-
-## License
-
-See repository history and author contacts for licensing information.
